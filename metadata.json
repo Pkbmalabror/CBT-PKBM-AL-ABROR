@@ -1,0 +1,6 @@
+{
+  "name": "Cendekia CBT",
+  "description": "Aplikasi ujian online berbasis web (Computer Based Test) dengan bank soal, jadwal ujian, timer server-side, auto-save jawaban, dan rekap nilai CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
